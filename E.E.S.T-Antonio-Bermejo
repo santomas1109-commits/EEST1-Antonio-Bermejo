@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>E.E.S.T. N°1 "Antonio Bermejo" | Junín</title>
+  <meta name="description" content="Escuela Secundaria Técnica N°1 Antonio Bermejo - Junín. 5 orientaciones: Automotores, Electrónica, Electromecánica, Maestro Mayor de Obras y Energías Renovables."/>
+  
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  
+  <style>
+    :root {--azul:#003087;--celeste:#00a2e8;--gris:#f4f4f4;--blanco:#ffffff;}
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{font-family:'Roboto',sans-serif;color:#333;line-height:1.7;background:var(--blanco);}
+    h1,h2,h3,h4{font-family:'Montserrat',sans-serif;font-weight:700;color:var(--azul);}
+    header{
+      background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1581092160562-36aa978e1636?ixlib=rb-4.0.3&auto=format&fit=crop&q=80') center/cover no-repeat;
+      height:100vh;color:white;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:0 20px;
+    }
+    header img.logo { width: 150px; margin-bottom: 20px; }
+    header h1{font-size:3.8rem;margin-bottom:15px;}
+    header p{font-size:1.5rem;max-width:900px;}
+    nav{background:var(--azul);position:fixed;width:100%;top:0;z-index:1000;box-shadow:0 4px 10px rgba(0,0,0,0.2);}
+    nav ul{display:flex;justify-content:center;list-style:none;padding:18px 0;flex-wrap:wrap;}
+    nav ul li{margin:0 18px;}
+    nav ul li a{color:white;text-decoration:none;font-weight:600;font-size:1.1rem;transition:0.3s;}
+    nav ul li a:hover{color:var(--celeste);}
+    section{padding:90px 5%;}
+    .container{max-width:1200px;margin:0 auto;}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:30px;margin-top:40px;}
+    .card{background:white;padding:30px;border-radius:12px;box-shadow:0 8px 25px rgba(0,0,0,0.1);text-align:center;transition:0.3s;}
+    .card:hover{transform:translateY(-12px);box-shadow:0 15px 35px rgba(0,0,0,0.15);}
+    .card i{font-size:3.5rem;color:var(--celeste);margin-bottom:20px;}
+    .btn{display:inline-block;background:var(--celeste);color:white;padding:14px 32px;border-radius:50px;text-decoration:none;font-weight:600;margin-top:20px;transition:0.3s;}
+    .btn:hover{background:var(--azul);transform:scale(1.05);}
+    footer{background:var(--azul);color:white;text-align:center;padding:50px 20px;}
+    .whatsapp{position:fixed;bottom:25px;right:25px;background:#25d366;color:white;width:65px;height:65px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:35px;box-shadow:0 5px 15px rgba(0,0,0,0.3);z-index:999;transition:0.3s;}
+    .whatsapp:hover{transform:scale(1.1);}
+    @media (max-width:768px){
+      header h1{font-size:2.6rem;}
+      nav ul{flex-direction:column;padding:10px 0;}
+      nav ul li{margin:8px 0;}
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#oferta">Oferta Educativa</a></li>
+      <li><a href="#inscripciones">Inscripciones</a></li>
+      <li><a href="#vida">Vida Estudiantil</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <header id="inicio">
+    <img src="https://scontent.xx.fbcdn.net/v/t39.30808-6/459472469_122153949074017592_5971671305964480832_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=8g7q1j9qhgIQ7kNvgE8Q3Z1&_nc_ht=scontent.xx&edm=ANTmanEAAAA&oh=00_AYAXa8_7Kq4c0n8uZ3gK8lW4x0w0l6s2uJ3xV9e8aI3oQ&oe=657F6C1D" alt="Logo E.E.S.T. N°1 Antonio Bermejo" class="logo">
+    <h1>E.E.S.T. N°1 "Antonio Bermejo"</h1>
+    <p>Junín, Buenos Aires │ Escuela secundaria técnica con doble turno │ Cuenta con 5 especialidades: Automotores, Electrónica, Electromecánica, Maestro Mayor de Obras y Energías Renovables │ Ubicada en Lebensohn 125, Junín │ Logros: Bicampeones nacionales Desafío Eco YPF 2024-2025, premios en robótica nacional e internacional, mención en olimpíadas de electromecánica</p>
+    <a href="#inscripciones" class="btn">Inscribite 2026</a>
+  </header>
+
+  <section id="nosotros">
+    <div class="container">
+      <h2 style="text-align:center;font-size:2.8rem;margin-bottom:30px;">Nuestra Escuela</h2>
+      <p>La Escuela de Educación Secundaria Técnica N°1 "Antonio Bermejo" de Junín, conocida como "El Industrial", fue fundada en 1924 y es la primera escuela técnica del noroeste bonaerense. Nombrada en honor al Dr. Antonio Bermejo, quien impulsó la educación técnica en Argentina como Ministro de Culto e Instrucción Pública. En sus 100 años de historia, ha formado miles de técnicos con salida laboral inmediata, participando activamente en el desarrollo industrial y educativo del país.</p>
+      <p>Desde sus inicios como Escuela Industrial de la Nación, influenciada por el Ing. Otto Krause, ha evolucionado con leyes clave como la Ley de Educación Técnico-Profesional de 2003 y la Ley de Educación Nacional, recuperando el enfoque en la formación técnica contra modelos neoliberales. Hoy es una institución pública, mixta, urbana, de jornada simple pero con doble turno para talleres prácticos, con énfasis en valores, creatividad y excelencia.</p>
+      <p>Con una matrícula diversa (más del 30% mujeres), la escuela ha sido pionera en innovaciones educativas, articulando teoría y práctica en talleres modernos. Ha superado desafíos como la década del 90 y la pandemia, manteniendo su compromiso con la comunidad de Junín y la región. Sus exalumnos integran el mercado laboral local y nacional, destacando en industrias clave.</p>
+      <div class="grid">
+        <div class="card"><i class="fas fa-trophy"></i><h3>Campeones Desafío Eco YPF</h3><p>Bicampeones nacionales 2024-2025</p></div>
+        <div class="card"><i class="fas fa-robot"></i><h3>Robótica</h3><p>Proyectos premiados nacional e internacionalmente</p></div>
+        <div class="card"><i class="fas fa-graduation-cap"></i><h3>Título Oficial</h3><p>Bachiller técnico con validez nacional</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="oferta" style="background:var(--gris);">
+    <div class="container">
+      <h2 style="text-align:center;font-size:2.8rem;margin-bottom:50px;">Oferta Educativa - 5 Orientaciones</h2>
+      <div class="grid">
+        <div class="card"><i class="fas fa-car"></i><h3>Técnico en Automotores</h3><p>Estudio de motores, chasis, diagnóstico electrónico, sistemas de inyección y mantenimiento vehicular. Incluye talleres prácticos para reparación y diseño de autos ecológicos, como en Desafío Eco YPF.</p></div>
+        <div class="card"><i class="fas fa-microchip"></i><h3>Técnico en Electrónica</h3><p>Reparación de equipos, PLC, domótica, automatización y telecomunicaciones. Proyectos en robótica y electrónica aplicada, con participación en olimpíadas nacionales.</p></div>
+        <div class="card"><i class="fas fa-tools"></i><h3>Técnico en Electromecánica</h3><p>Máquinas eléctricas, soldadura, mantenimiento industrial y orientación agraria. Enfocado en transmisión de movimiento y energía, con menciones en competencias como Setup Challenger.</p></div>
+        <div class="card"><i class="fas fa-hard-hat"></i><h3>Maestro Mayor de Obras</h3><p>Construcción, planos, dirección de obra, presupuestos y estructuras antisísmicas. Dibujo asistido por computadora y manejo de obras civiles, con salida laboral en construcción.</p></div>
+        <div class="card"><i class="fas fa-solar-panel"></i><h3>Técnico en Energías Renovables</h3><p>Eólica, solar fotovoltaica, instalación y mantenimiento de sistemas sostenibles. Nueva tecnicatura con enfoque en medio ambiente y salida laboral en energías limpias.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="inscripciones">
+    <div class="container">
+      <h2 style="text-align:center;font-size:2.8rem;margin-bottom:40px;">Inscripciones 2026</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Fechas</h3>
+          <p><strong>Preinscripción online:</strong> 1 al 30 de noviembre 2025<br>
+             <strong>Inscripción presencial:</strong> 1 al 19 de diciembre 2025<br>
+             <strong>Inicio de clases:</strong> 2 de marzo 2026</p>
+          <a href="https://abcde.educacion.gob.ar" target="_blank" class="btn">Preinscribite aquí</a>
+        </div>
+        <div class="card">
+          <h3>Requisitos</h3>
+          <ul style="text-align:left;margin:20px 0;">
+            <li>Certificado de alumno regular</li>
+            <li>Fotocopia DNI</li>
+            <li>Certificado de vacunación</li>
+            <li>Fotocopia del boletín de 6° grado</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="vida" style="background:var(--gris);">
+    <div class="container">
+      <h2 style="text-align:center;font-size:2.8rem;margin-bottom:50px;">Vida Estudiantil</h2>
+      <p>En la E.E.S.T. N°1 operamos con doble turno para maximizar el aprendizaje práctico en talleres. Contamos con un comedor escolar para almuerzos, fomentando la convivencia. Realizamos salidas educativas a industrias y eventos. Premios incluyen bicampeonatos en Desafío Eco YPF 2024-2025, menciones en olimpíadas de electromecánica, premios en robótica (Roboliga, Robocup). Participamos en torneos deportivos como fútbol, vóley, y culturales como teatro y muralismo.</p>
+      <div class="grid">
+        <div class="card"><i class="fas fa-car-battery"></i><h3>Desafío Eco YPF</h3><p>¡Campeones nacionales 2023, 2024 y 2025!</p></div>
+        <div class="card"><i class="fas fa-robot"></i><h3>Robótica</h3><p>Roboliga, Robocup, torneos nacionales</p></div>
+        <div class="card"><i class="fas fa-futbol"></i><h3>Deportes y Cultura</h3><p>Fútbol, vóley, teatro, muralismo</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="container">
+      <h2 style="text-align:center;font-size:2.8rem;margin-bottom:50px;">Contacto</h2>
+      <div class="grid">
+        <div>
+          <p><i class="fas fa-map-marker-alt" style="color:var(--celeste);"></i> Lebensohn 125, Junín, Buenos Aires</p>
+          <p><i class="fas fa-phone" style="color:var(--celeste);"></i> (0236) 442-2286</p>
+          <p><i class="fas fa-envelope" style="color:var(--celeste);"></i> tecnica1junin@abc.gob.ar</p>
+          <br>
+          <p style="font-size:1.4rem;">Seguinos en redes:</p>
+          <p>
+            <a href="https://www.instagram.com/escuelatecnica1junin" target="_blank"><i class="fab fa-instagram fa-2x" style="color:#E4405F;margin:0 15px;"></i></a>
+            <a href="https://www.facebook.com/eest1junin" target="_blank"><i class="fab fa-facebook fa-2x" style="color:#1877F2;margin:0 15px;"></i></a>
+            <a href="https://www.youtube.com/@escuelatecnica1junin" target="_blank"><i class="fab fa-youtube fa-2x" style="color:#FF0000;margin:0 15px;"></i></a>
+          </p>
+        </div>
+        <div>
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3288.971!2d-60.948765!3d-34.582345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bcca3b3e8f8e8d%3A0x8f8e8e8e8e8e8e8e!2sE.E.S.T.%20N%C2%BA1%20Antonio%20Bermejo!5e0!3m2!1ses!2sar!4v1700000000000" width="100%" height="350" style="border:0;border-radius:12px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 E.E.S.T. N°1 "Antonio Bermejo" | Junín, Buenos Aires</p>
+    <p>Diseño y desarrollo web por <strong>Santiago Ordoñez</strong></p>
+  </footer>
+
+  <a href="https://wa.me/5492364625034?text=¡Hola!%20Quiero%20información%20sobre%20la%20EEST%20N°1" class="whatsapp" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+</body>
+</html>
